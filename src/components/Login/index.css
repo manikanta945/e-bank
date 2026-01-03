@@ -1,0 +1,43 @@
+.bg-container {
+  background-color: #152850;
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.bg-blue {
+  background-color: #e0eefe;
+  display: flex;
+  margin: 100px;
+  border-radius: 20px;
+  justify-content: space-between;
+}
+.data {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 50px;
+  color: black;
+  background-color: white;
+  width: 40vw;
+  border-radius: 20px;
+}
+
+.login-img {
+  width: 30%;
+  margin: 50px;
+}
+.btn {
+  display: flex;
+  background-color: #1565d8;
+  width: 70%;
+  color: white;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 20px;
+}
+.red {
+  color: red;
+}
